@@ -1,8 +1,7 @@
 # Killian Gerard — Portfolio
 
-Personal portfolio site for **Killian Gerard**, a Mechatronics Engineering graduate
-working across machine learning, embedded robotics and high-speed-rail vibration
-analysis, currently studying for an MSc in Fintech at IE Madrid.
+Personal portfolio site for **Killian Gerard**, an MSc Fintech student at IE Madrid
+working across finance, AI and machine learning, with a Mechatronics Engineering background.
 
 **Live site:** https://killiang27.github.io
 
@@ -11,6 +10,8 @@ analysis, currently studying for an MSc in Fintech at IE Madrid.
 - `assets/` — figures, the social preview card, and the CV / portfolio PDFs
 
 ## Featured projects
+- **Personal finance ledger (API, database, dashboard)**: https://github.com/killiang27/smd-app
+- **Budget manager**: https://github.com/killiang27/budget-manager
 - **Remaining Useful Life of Li-ion batteries (LSTM)** — https://github.com/killiang27/li-ion-battery-rul-prediction
 - **High-Speed-Rail suspension with ML anomaly detection** — https://github.com/killiang27/train-vibration-anomaly-detection
 
