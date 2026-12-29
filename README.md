@@ -1,6 +1,6 @@
 # Killian Gerard — Portfolio
 
-Personal portfolio site for **Killian Gerard**, an MSc Fintech student at IE Madrid
+Personal portfolio site for **Killian Gerard**, an MSc Fintech student at IE University
 working across finance, AI and machine learning, with a Mechatronics Engineering background.
 
 **Live site:** https://killiang27.github.io
